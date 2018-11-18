@@ -1,6 +1,6 @@
 # Veebileht Meie loomad
 
-Selle lehe eesmärk on tutvustada imelisi koduloomiloomi Nora, Estik ja Holger- Felix.
+Selle lehe eesmärk on tutvustada imelisi koduloomi Nora, Estik ja Holger- Felix.
 
 Tiimi liikmed on Carmen- Ly Truu, Kristina Kevel ja Maria Pibilota Murumaa.
 
